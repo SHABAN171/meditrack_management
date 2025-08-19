@@ -19,6 +19,7 @@ class User(AbstractUser):
 
 class Patient(models.Model):
     user = models.OneToOneField(User, on_delete=models.CASCADE)
+   
     address = models.TextField()
     date_of_birth = models.DateField()
     gender = models.CharField(max_length=10, choices=[('MALE', 'Male'), ('FEMALE', 'Female')], null=True)
